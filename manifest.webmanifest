@@ -1,0 +1,25 @@
+{
+  "name": "Star Catcher Duel",
+  "short_name": "Star Duel",
+  "description": "A free 2-player space duel. Catch stars, dodge asteroids and outscore your friend.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0d26",
+  "theme_color": "#0b0d26",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
